@@ -14,9 +14,17 @@ It is advertised as a fast and accurate sensor and in hindsight, it would probab
 
 So the first attempt at wiring everything up after prototyping looked a bit messy, but it did work... Gotta love the gratuitous use of gaffer tape.
 
+[[https://github.com/nigeljohnson73/gStation/blob/master/res/Version_1.jpg|Version 1 of the wiring spaghetti and solder party]]
+
 I built a couple of custom PCBs, one to handle the 5v side and another to do the 'hot' 240v side. This was way tidier and no excessive heat was detected (although I was only pulling about 150 watts altogether).
 
-Finally, a combined board and some 3D printed parts led to this. 
+[[https://github.com/nigeljohnson73/gStation/blob/master/res/Version_2.jpg|Version 2 of the wiring]]
+
+[[https://github.com/nigeljohnson73/gStation/blob/master/res/Version_2_flir.jpg|Version 2 of the wiring, checking the infrared]]
+
+Finally, version 3, a combined board and some 3D printed parts led to this. 
+
+[[https://github.com/nigeljohnson73/gStation/blob/master/res/Version_3.jpg|Version 3 of the wiring]]
 
 I had hoped the exposed wiring would have been way cooler than it actually is. But making all the wires ferruled for safety meant that it took me 2 days to assemble everything, so if I wanted to offer a kit, then it would be expensive, and if I wanted to do the assembly... it would be astronomically expensive. Version 4 would just be a fully covered box.
 
