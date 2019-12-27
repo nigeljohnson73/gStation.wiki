@@ -1,5 +1,3 @@
-## Pinouts
-
 The custom PCB I have built has gone through various iterations and things have moved around a bit with trying to optimize the board space and access to the pins. I only have access to Fritzing for designing PCBs so I'm limited in the tracks and things I can layout. When setting up the GPIO you probably want to set it up to this so things will work out of the box.
 
 The latest version of the board is `2.1g` and is outlined below. I could add another bank of pins, but I am 
@@ -8,7 +6,7 @@ a much bigger Pi for all the new sensor or triggers I want.
 
 ![Pinout defintion](https://drive.google.com/uc?id=12JmH5ScMZp-obORhgVlYbhvnULQuYN1d)
 
-### Things to note:
+## Things to note:
 
  * All of the sensors are 3v3 sensors and the data lines are attached to the pin labelled.
  * All of the sensor pins require 10k pull-up resistors. If you use a DHT11/22 breakout it will have a 
@@ -21,7 +19,7 @@ a much bigger Pi for all the new sensor or triggers I want.
  
  The board version pin-outs are listed below.
  
-### 2.1g Pinouts (plus the MH-Z19B on the serial port)
+## 2.1g Pinouts (plus the MH-Z19B on the serial port)
 
 ```
 setupGpio(): runtime_version = 2.1g
@@ -39,7 +37,7 @@ setupGpio(): button_pin = 10
 setupGpio(): led_pin = 9
 ```
 
-### 2.1f Pinouts (plus the MH-Z19B on the serial port)
+## 2.1f Pinouts (plus the MH-Z19B on the serial port)
 
 ```
 setupGpio(): runtime_version = 2.1f
@@ -56,7 +54,7 @@ setupGpio(): trigger_pin_6 = 11
 setupGpio(): button_pin = 9
 ```
 
-### 2.0c Pinouts (requires additional 330-ohm load off-board for the LED)
+## 2.0c Pinouts (requires additional 330-ohm load off-board for the LED)
 
 ```
 setupGpio(): runtime_version = 2.0c
@@ -71,7 +69,7 @@ setupGpio(): button_pin = 9
 setupGpio(): led_pin = 10
 ```
 
-### 2.0b Pinouts
+## 2.0b Pinouts
 
 ```
 setupGpio(): runtime_version = 2.0b
@@ -85,7 +83,7 @@ setupGpio(): trigger_pin_4 = 25
 setupGpio(): button_pin = 9
 ```
 
-### 2.0 Pinouts
+## 2.0 Pinouts
 
 ```
 setupGpio(): runtime_version = 2.0
