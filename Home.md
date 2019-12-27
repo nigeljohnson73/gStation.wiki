@@ -3,3 +3,5 @@ Welcome to the gStation wiki! While the configuration items are documented in th
 In the meantime check out the [[History|History]] page for an overview of how I got here.
 
 More stuff coming soon!
+
+Oh, note to self, Host images on google drive and change '`open`' to '`uc`' in the sharable link. [like here](https://blog.usejournal.com/host-static-images-for-your-apps-or-website-on-google-drive-hotlink-to-gdrive-images-358d6fcf8ef7)
