@@ -1,6 +1,15 @@
 ## Version 2.0
 
-Version 2 is completely different and will have more details soon.
+Assuming you have a [Pi Zero WH][PARTPI], with the [correct power supply][PARTPIPOWER] and [SD card][PARTSDCARD], you only need some wire and connectors to suit your purposes, plus the specialised parts below. You can also use an extension cable and splice the Solid State Relay into the live wire. Lights, Heaters etc are not listed either.
+
+ * [OLED screen][PARTOLED]. ~£6. Uses the I2C bus and expects to be 128x64 pixels.
+ * [Momentary push button][PARTBUTTON]. ~£1.
+ * [DS18B20][PARTTEMP] for waterproofed temperature only. ~£2
+ * [DHT22][PARTDHT22] for temperature and humidity. ~£5. (A DHT11 can be substituted if you like ~£3)
+ * [MH-Z19B][PARTMHZ19B] if you want to measure CO2 levels. ~£17.
+ * [CX240D5][PARTSSR2] Solid State Relay for each trigger you want to control. ~£13 x3 for example.
+
+For an approximate total of under £70 for parts (which could be cheaper if you don't order via amazon prime) plus £30 for the controller bits plus cables, connectors and extensions, you can have a really cool hydroponics setup in your 4'x4' grow tent (assuming you already have the tent, heat, lights and fans) with CO2 triggered venting. For £30 less you get a nice reptile vivarium controller (assuming you already have the reptile and vivarium) or succulent care station or germination station (assuming you alrea... well you get the picture).
 
 ## Version 1.0
 
@@ -23,11 +32,15 @@ then there is less to work out. You will need to substitute parts below if you l
 [PARTFUSE]: https://smile.amazon.co.uk/dp/B07DS3X4XT
 [PARTSSR]: https://smile.amazon.co.uk/dp/B07BVXT8L5
 [PARTPSU]: https://smile.amazon.co.uk/dp/B073GPSY4T
-[PARTOLED]: https://smile.amazon.co.uk/dp/B07NLVK4D5
-[PARTTEMP]: https://smile.amazon.co.uk/dp/B01M4NGFKF
 [PARTPLUG]: https://uk.rs-online.com/web/p/plug-sockets/5000459
 [PARTHEAT]: https://smile.amazon.co.uk/dp/B07GYWRNNY
 [PARTLIGHT]: https://smile.amazon.co.uk/dp/B07L57Z5TP
 [PARTPI]: https://thepihut.com/products/raspberry-pi-zero-w?variant=547421782033
+[PARTPIPOWER]: https://thepihut.com/products/power-supply-uk-plug-5v-2a
 [PARTSDCARD]: https://smile.amazon.co.uk/dp/B073K14CVB
-[PARTBUTTON]: https://smile.amazon.co.uk/dp/B075WT4T75
+[PARTOLED]: https://smile.amazon.co.uk/dp/B07NLVK4D5
+[PARTTEMP]: https://smile.amazon.co.uk/dp/B01M4NGFKF
+[PARTBUTTON]: https://smile.amazon.co.uk/dp/B07DS3SNMS
+[PARTDHT22]: https://smile.amazon.co.uk/dp/B07T645NY7
+[PARTMHZ19B]: https://smile.amazon.co.uk/dp/B07VD15YRP
+[PARTSSR2]: https://uk.rs-online.com/web/p/products/2912371/
