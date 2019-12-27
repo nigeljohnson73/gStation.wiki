@@ -1,4 +1,4 @@
-# Resources used
+## Resources used
 
 Here is a list of things I found useful on my journey.
 
@@ -12,7 +12,7 @@ Here is a list of things I found useful on my journey.
 * [OLED wiring diagram and tutorial][OLED]
 * [Decent GPIO pinout][GPIOPIOUT]
 
-# Improvements
+## Improvements
 
 An I2C bus temp/humidity sensor for environmental monitoring.
 
@@ -28,7 +28,7 @@ PID tuned Heat controller for stopping the oscillation in the heater.
 
 I incorporated some of this stuff but then moved on a bit. I thought I'd keep it in case I need it again later.
 
-### DHT22 Humidity and temperature module
+## DHT22 Humidity and temperature module
 
 * [General overview][DHT22OVERVIEW]
 * [Data logger example][DH22LOGGER]
