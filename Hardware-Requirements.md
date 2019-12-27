@@ -4,7 +4,7 @@ Assuming you have a [Pi Zero WH][PARTPI], with the [correct power supply][PARTPI
 
  * [OLED screen][PARTOLED]. ~£6. Uses the I2C bus and expects to be 128x64 pixels.
  * [Momentary push button][PARTBUTTON]. ~£1.
- * [DS18B20][PARTTEMP] for waterproofed temperature only. ~£2
+ * [DS18B20][PARTTEMP] for waterproofed temperature only (It's also faster and more accurate). ~£2
  * [DHT22][PARTDHT22] for temperature and humidity. ~£5. (A DHT11 can be substituted if you like ~£3)
  * [MH-Z19B][PARTMHZ19B] if you want to measure CO2 levels. ~£17.
  * [CX240D5][PARTSSR2] Solid State Relay for each trigger you want to control. ~£13 x3 for example.
