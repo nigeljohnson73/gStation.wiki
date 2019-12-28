@@ -1,3 +1,5 @@
+If you want to see the difference between the temperature sensors, see the [sensors section](#sensors-explained) below.
+
 ## Version 2.0
 
 Assuming you have a [Pi Zero WH][PARTPI], with the [correct power supply][PARTPIPOWER] and [SD card][PARTSDCARD], you only need some wire and connectors to suit your purposes, plus the specialised parts below. You can also use an extension cable and splice the Solid State Relay into the live wire. Lights, Heaters etc are not listed either.
@@ -27,6 +29,34 @@ then there is less to work out. You will need to substitute parts below if you l
  * [A light][PARTLIGHT]
  * [A Raspberry Pi Zero][PARTPI]
  * [An SD card][PARTSDCARD]
+
+## Senors explained
+
+What are the differences between the different sensors used? well, let's take a look.
+
+### The DHT11/22 temperature and humidity
+
+The DHT11 has been a reliable sensor in hobby electronics for years. The upgraded DHT22 is more accurate, less prone to spurious outliers but a little slower (refresh rates of 2 seconds as opposed to 1 second for the DHT11). Both of these are fine for our purposes as we only poll the sensor every 5 seconds anyway, and they do provide a humidity reading. The problem with these sensors is that they are very 'noisy' in that the values between readings can fluctuate a fair bit. Also, an occasional way out of range value is possible despite checking the CRC and handling failures with retries as required. A typical temperature graph would look something like this:
+
+![DHT22 temperature graph](https://drive.google.com/uc?id=1tSJ_az1dv3GqDdLIZnRKb7nFrijEae-4)
+
+You can see the outliers circled, and this was a good test run. I was getting -7 degrees and 45 degrees in some readings. The banding you can see is just because of the resolution of the sensor.
+
+Here is a humidity graph for the same period, with the outliers circled. There were generally less of those.
+
+![DHT22 humidity graph](https://drive.google.com/uc?id=1Ec04Xfewgaka9L-mZzcYB13bORqLvRQ1)
+
+These sensors are good in slow-moving air and can be more glitchy in faster-moving air with values being more a "feels like" rather than actual values. This is generally fine and can be mitigated by the use of some simple shielding to reduce airflow. You should not stop airflow or temperature becomes a radiated temperature from the container and humidity is generally unspecific.
+
+### DS18B20 temperature only sensor
+
+This sensor is probably the best option if you only want a temperature reading. It is fast, accurate and comes in a waterproof housing option. In terms of accuracy, you can see how smooth the graph below is and the significant lack of outliers.
+
+![DS18B20 temperature graph](https://drive.google.com/uc?id=13WNAq9agX_2kxbxqjpPLZPJxN9hkmnUv)
+
+### MH-Z19 and MH-Z19B carbon dioxide and temperature sensor
+
+This sensor is still in testing so I don't yet know a lot about it, but it is an air based sensor. The MH-Z19*B* is an upgraded version, but they are both serial devices and both seem reasonably accurate at this point. The older - non-B version - is a little cheaper.
 
 [PARTPOWERIN]: https://uk.rs-online.com/web/p/iec-connectors/3521831/
 [PARTFUSE]: https://smile.amazon.co.uk/dp/B07DS3X4XT
