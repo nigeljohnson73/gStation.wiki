@@ -46,8 +46,6 @@ Here is a humidity graph for the same period, with the outliers circled. There w
 
 ![DHT22 humidity graph](https://drive.google.com/uc?id=1Ec04Xfewgaka9L-mZzcYB13bORqLvRQ1)
 
-These sensors are good in slower-moving air and can be more glitchy in faster-moving air with values being more a "feels like" rather than actual values.
-
 ### DS18B20 temperature only sensor
 
 This sensor is probably the best option if you only want a temperature reading. It is fast, accurate and comes in a waterproof housing option. In terms of accuracy, you can see how smooth the graph below is and the significant lack of outliers.
