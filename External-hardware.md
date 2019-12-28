@@ -11,7 +11,7 @@ Assuming you have a [Pi Zero WH][PARTPI], with the [correct power supply][PARTPI
  * [MH-Z19B][PARTMHZ19B] if you want to measure CO2 levels. ~£17.
  * [CX240D5][PARTSSR2] Solid State Relay for each trigger you want to control. ~£13 x3 for example.
 
-For an approximate total of under £70 for parts (which could be cheaper if you don't order via amazon prime) plus £30 for the controller bits plus cables, connectors and extensions, you can have a really cool hydroponics setup in your 4'x4' grow tent (assuming you already have the tent, heat, lights and fans) with CO2 triggered venting. For £30 less you get a nice reptile vivarium controller (assuming you already have the reptile and vivarium) or succulent care station or germination station (assuming you alrea... well you get the picture).
+For an approximate total of under £70 for parts (which could be cheaper if you don't order via amazon prime) plus £30 for the controller bits plus cables, connectors and extensions, you can have a really cool hydroponics setup in your 4'x4' grow tent (assuming you already have the tent, heat, lights and fans) with CO2 triggered venting. For £30 less you get a nice reptile vivarium controller (assuming you already have the reptile and vivarium) or Deep Water Culture controller (assuming you already have the bucket, air pump, etc) or succulent care station or germination station (assuming you alrea... well you get the picture).
 
 ## Version 1.0
 
