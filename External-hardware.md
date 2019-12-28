@@ -46,7 +46,7 @@ Here is a humidity graph for the same period, with the outliers circled. There w
 
 ![DHT22 humidity graph](https://drive.google.com/uc?id=1Ec04Xfewgaka9L-mZzcYB13bORqLvRQ1)
 
-These sensors are good in slow-moving air and can be more glitchy in faster-moving air with values being more a "feels like" rather than actual values. This is generally fine and can be mitigated by the use of some simple shielding to reduce airflow. You should not stop airflow or temperature becomes a radiated temperature from the container and humidity is generally unspecific.
+These sensors are good in slower-moving air and can be more glitchy in faster-moving air with values being more a "feels like" rather than actual values.
 
 ### DS18B20 temperature only sensor
 
